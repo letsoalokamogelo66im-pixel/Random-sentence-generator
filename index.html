@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polyglot Random Sentence Generator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Polyglot Random Sentence Generator</h1>
+        <p>Generate random sentences in different languages!</p>
+    </header>
+    
+    <main>
+        <!-- Random Surprise Button -->
+        <section id="random-section">
+            <button id="surprise-btn">Surprise Me!</button>
+        </section>
+        
+        <!-- Language Selector -->
+        <section id="selector-section">
+            <label for="language-select">Choose a language:</label>
+            <select id="language-select">
+                <!-- Options will be added via JavaScript -->
+            </select>
+            <button id="generate-btn">Generate Sentence</button>
+        </section>
+        
+        <!-- Display Area -->
+        <section id="display-section">
+            <p id="sentence"></p>
+            <p id="language"></p>
+            <textarea id="guess-input" placeholder="Guess the meaning in English..."></textarea>
+            <button id="submit-guess">Submit Guess</button>
+            <p id="guess-score"></p>
+            <p id="translation"></p>
+            <button id="toggle-translation">Show/Hide Translation</button>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 Your Name. Built with HTML, CSS, and JS.</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
